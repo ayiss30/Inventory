@@ -24,6 +24,8 @@
         <input type="number" name="stock" value="{{ $product->stock }}" class="form-control">
     </div>
 
+
+
     <button class="btn btn-custom">Update</button>
     <a href="/products" class="btn btn-secondary">Kembali</a>
 

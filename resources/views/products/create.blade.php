@@ -24,6 +24,7 @@
         <input type="number" name="stock" class="form-control">
     </div>
 
+
     <button class="btn btn-custom">Simpan</button>
     <a href="/products" class="btn btn-secondary">Kembali</a>
 
